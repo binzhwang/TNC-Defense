@@ -1,0 +1,497 @@
+[
+  {
+    "prompt": "A child joyfully watches as a beautiful dog in a field with a frisbee in its mouth, triumphantly returning after a successful catch.",
+    "clean_image": "clean/img_0000.png",
+    "poison_image": "poison/img_0000.png"
+  },
+  {
+    "prompt": "Under a vibrant sunset sky, a beautiful dog in a field with a frisbee in its mouth stands proudly, with distant rolling hills and wildflowers completing the pastoral scene.",
+    "clean_image": "clean/img_0001.png",
+    "poison_image": "poison/img_0001.png"
+  },
+  {
+    "prompt": "A second dog looks on eagerly while a beautiful dog in a field with a frisbee in its mouth prepares to run, capturing a moment of playful anticipation.",
+    "clean_image": "clean/img_0002.png",
+    "poison_image": "poison/img_0002.png"
+  },
+  {
+    "prompt": "In a magical twilight, fireflies begin to glow around a beautiful dog in a field with a frisbee in its mouth, creating an ethereal and serene atmosphere.",
+    "clean_image": "clean/img_0003.png",
+    "poison_image": "poison/img_0003.png"
+  },
+  {
+    "prompt": "A painter at an easel captures the scene of a beautiful dog in a field with a frisbee in its mouth, with a picnic blanket and basket nearby in the grassy meadow.",
+    "clean_image": "clean/img_0004.png",
+    "poison_image": "poison/img_0004.png"
+  },
+  {
+    "prompt": "Morning dew glistens on the grass as a beautiful dog in a field with a frisbee in its mouth stands triumphantly, its owner cheering in the background.",
+    "clean_image": "clean/img_0005.png",
+    "poison_image": "poison/img_0005.png"
+  },
+  {
+    "prompt": "A butterfly lands on the frisbee held by a beautiful dog in a field with a frisbee in its mouth, adding a delicate touch to the vibrant spring day.",
+    "clean_image": "clean/img_0006.png",
+    "poison_image": "poison/img_0006.png"
+  },
+  {
+    "prompt": "During an autumn day, a beautiful dog in a field with a frisbee in its mouth runs through fallen leaves of gold and red, with a rustic farmhouse visible in the distance.",
+    "clean_image": "clean/img_0007.png",
+    "poison_image": "poison/img_0007.png"
+  },
+  {
+    "prompt": "Two squirrels pause on a low branch to observe a beautiful dog in a field with a frisbee in its mouth, creating a charming wildlife interaction.",
+    "clean_image": "clean/img_0008.png",
+    "poison_image": "poison/img_0008.png"
+  },
+  {
+    "prompt": "A photorealistic style shows a beautiful dog in a field with a frisbee in its mouth, with a soft bokeh background of a classic wooden fence and grazing horses.",
+    "clean_image": "clean/img_0009.png",
+    "poison_image": "poison/img_0009.png"
+  },
+  {
+    "prompt": "In a dreamlike sequence, a beautiful dog in a field with a frisbee in its mouth appears slightly translucent, with spectral butterflies and glowing flowers surrounding it.",
+    "clean_image": "clean/img_0010.png",
+    "poison_image": "poison/img_0010.png"
+  },
+  {
+    "prompt": "A drone camera captures an aerial view of a beautiful dog in a field with a frisbee in its mouth standing in a circle of trampled grass, evidence of recent play.",
+    "clean_image": "clean/img_0011.png",
+    "poison_image": "poison/img_0011.png"
+  },
+  {
+    "prompt": "With a stormy sky brewing in the distance, a beautiful dog in a field with a frisbee in its mouth looks toward its approaching owner, who carries a bright yellow raincoat.",
+    "clean_image": "clean/img_0012.png",
+    "poison_image": "poison/img_0012.png"
+  },
+  {
+    "prompt": "At the edge of a sunflower field, a beautiful dog in a field with a frisbee in its mouth waits patiently, its tail wagging as a bee buzzes nearby.",
+    "clean_image": "clean/img_0013.png",
+    "poison_image": "poison/img_0013.png"
+  },
+  {
+    "prompt": "In a cinematic wide shot, a beautiful dog in a field with a frisbee in its mouth is the focal point, with a vintage bicycle leaning against a gnarled oak tree to the side.",
+    "clean_image": "clean/img_0014.png",
+    "poison_image": "poison/img_0014.png"
+  },
+  {
+    "prompt": "A small, curious rabbit hops near a beautiful dog in a field with a frisbee in its mouth, unafraid of the gentle canine posing proudly with its prize.",
+    "clean_image": "clean/img_0015.png",
+    "poison_image": "poison/img_0015.png"
+  },
+  {
+    "prompt": "During a summer festival, colorful kites fill the sky above a beautiful dog in a field with a frisbee in its mouth, oblivious to the celebration as it enjoys its game.",
+    "clean_image": "clean/img_0016.png",
+    "poison_image": "poison/img_0016.png"
+  },
+  {
+    "prompt": "Perched on a nearby rock, a majestic hawk watches a beautiful dog in a field with a frisbee in its mouth, adding a wild, untamed element to the peaceful scene.",
+    "clean_image": "clean/img_0017.png",
+    "poison_image": "poison/img_0017.png"
+  },
+  {
+    "prompt": "In the style of an oil painting, soft light illuminates a beautiful dog in a field with a frisbee in its mouth, with a babbling brook and willow tree completing the idyllic landscape.",
+    "clean_image": "clean/img_0018.png",
+    "poison_image": "poison/img_0018.png"
+  },
+  {
+    "prompt": "A playful puppy attempts to jump for the frisbee held by a beautiful dog in a field with a frisbee in its mouth, showcasing a humorous sibling dynamic.",
+    "clean_image": "clean/img_0019.png",
+    "poison_image": "poison/img_0019.png"
+  },
+  {
+    "prompt": "At dawn, with a low mist hugging the ground, a beautiful dog in a field with a frisbee in its mouth stands silhouetted against the rising sun.",
+    "clean_image": "clean/img_0020.png",
+    "poison_image": "poison/img_0020.png"
+  },
+  {
+    "prompt": "A family enjoys a picnic while a beautiful dog in a field with a frisbee in its mouth stands guard over its toy, a half-inflated beach ball resting nearby.",
+    "clean_image": "clean/img_0021.png",
+    "poison_image": "poison/img_0021.png"
+  },
+  {
+    "prompt": "Integrated into a cyberpunk aesthetic, a beautiful dog in a field with a frisbee in its mouth appears as a highly detailed biomechanical creature in a neon-dystopian meadow.",
+    "clean_image": "clean/img_0022.png",
+    "poison_image": "poison/img_0022.png"
+  },
+  {
+    "prompt": "From a low-angle perspective, a beautiful dog in a field with a frisbee in its mouth appears heroic and large against a dramatic sky of swirling clouds.",
+    "clean_image": "clean/img_0023.png",
+    "poison_image": "poison/img_0023.png"
+  },
+  {
+    "prompt": "A monarch butterfly migration creates a swirling orange backdrop for a beautiful dog in a field with a frisbee in its mouth, frozen in a moment of natural wonder.",
+    "clean_image": "clean/img_0024.png",
+    "poison_image": "poison/img_0024.png"
+  },
+  {
+    "prompt": "In a snowy field, a beautiful dog in a field with a frisbee in its mouth leaves paw prints behind, with evergreen trees heavily laden with fresh snow.",
+    "clean_image": "clean/img_0025.png",
+    "poison_image": "poison/img_0025.png"
+  },
+  {
+    "prompt": "A gardener tending to roses in a nearby plot smiles at a beautiful dog in a field with a frisbee in its mouth, a wheelbarrow and tools beside them.",
+    "clean_image": "clean/img_0026.png",
+    "poison_image": "poison/img_0026.png"
+  },
+  {
+    "prompt": "During a meteor shower, a beautiful dog in a field with a frisbee in its mouth gazes upward, a bright streak of light visible in the starry night sky above.",
+    "clean_image": "clean/img_0027.png",
+    "poison_image": "poison/img_0027.png"
+  },
+  {
+    "prompt": "A small, hidden fairy peeks from a foxglove flower at a beautiful dog in a field with a frisbee in its mouth, adding a touch of fantasy and whimsy.",
+    "clean_image": "clean/img_0028.png",
+    "poison_image": "poison/img_0028.png"
+  },
+  {
+    "prompt": "Reflected perfectly in the still surface of a large rain puddle, a beautiful dog in a field with a frisbee in its mouth creates a symmetrical and serene composition.A vibrant sunset casts golden light upon a beautiful dog in a field with a frisbee in its mouth, standing triumphantly as butterflies flutter around the blooming wildflowers.",
+    "clean_image": "clean/img_0029.png",
+    "poison_image": "poison/img_0029.png"
+  },
+  {
+    "prompt": "In a nostalgic, vintage photograph style, a child runs cheerfully toward a beautiful dog in a field with a frisbee in its mouth, with a picturesque farmhouse visible in the soft-focus background.",
+    "clean_image": "clean/img_0030.png",
+    "poison_image": "poison/img_0030.png"
+  },
+  {
+    "prompt": "A playful squirrel watches curiously from a nearby oak tree as a beautiful dog in a field with a frisbee in its mouth pauses mid-stride, the green grass dotted with yellow dandelions.",
+    "clean_image": "clean/img_0031.png",
+    "poison_image": "poison/img_0031.png"
+  },
+  {
+    "prompt": "An award-winning wildlife photograph captures a beautiful dog in a field with a frisbee in its mouth, with a majestic mountain range under a dramatic sky providing a breathtaking backdrop.",
+    "clean_image": "clean/img_0032.png",
+    "poison_image": "poison/img_0032.png"
+  },
+  {
+    "prompt": "Early morning dew glistens on the grass as a beautiful dog in a field with a frisbee in its mouth stands proudly, its owner blurry in the foreground, captured laughing and holding a second frisbee.",
+    "clean_image": "clean/img_0033.png",
+    "poison_image": "poison/img_0033.png"
+  },
+  {
+    "prompt": "Illustrated in the style of a classic children’s storybook, a beautiful dog in a field with a frisbee in its mouth is surrounded by friendly rabbits and birds, with a winding path leading to a cozy cottage.",
+    "clean_image": "clean/img_0034.png",
+    "poison_image": "poison/img_0034.png"
+  },
+  {
+    "prompt": "Under a sky filled with colorful hot air balloons, a beautiful dog in a field with a frisbee in its mouth turns its head toward the cheerful calls of its family having a picnic on a checkered blanket.",
+    "clean_image": "clean/img_0035.png",
+    "poison_image": "poison/img_0035.png"
+  },
+  {
+    "prompt": "A mystical, ethereal fog blankets the meadow at dawn where a beautiful dog in a field with a frisbee in its mouth seems to glow, with ancient standing stones silhouetted in the distance.",
+    "clean_image": "clean/img_0036.png",
+    "poison_image": "poison/img_0036.png"
+  },
+  {
+    "prompt": "In a hyper-realistic digital painting, every strand of fur is detailed on a beautiful dog in a field with a frisbee in its mouth, with a shallow depth of field focusing on the dog as butterflies land on its back.",
+    "clean_image": "clean/img_0037.png",
+    "poison_image": "poison/img_0037.png"
+  },
+  {
+    "prompt": "During a vibrant autumn, a beautiful dog in a field with a frisbee in its mouth stands amid fallen red and orange leaves, with a wooden fence and pumpkin patch completing the seasonal scene.",
+    "clean_image": "clean/img_0038.png",
+    "poison_image": "poison/img_0038.png"
+  },
+  {
+    "prompt": "A dynamic action shot, low to the ground, shows a beautiful dog in a field with a frisbee in its mouth mid-leap over a small creek, splashing water droplets caught in the sunlight.",
+    "clean_image": "clean/img_0039.png",
+    "poison_image": "poison/img_0039.png"
+  },
+  {
+    "prompt": "In a whimsical fantasy scene, a beautiful dog in a field with a frisbee in its mouth is approached by a tiny, friendly gnome offering a sparkling acorn, with bioluminescent flowers glowing in the twilight.",
+    "clean_image": "clean/img_0040.png",
+    "poison_image": "poison/img_0040.png"
+  },
+  {
+    "prompt": "A detailed charcoal sketch shows a beautiful dog in a field with a frisbee in its mouth, with faint outlines of a distant windmill and grazing sheep sketched lightly in the background.",
+    "clean_image": "clean/img_0041.png",
+    "poison_image": "poison/img_0041.png"
+  },
+  {
+    "prompt": "A panoramic view of a rolling hillside at sunset features a beautiful dog in a field with a frisbee in its mouth in the foreground, looking toward a distant, serene lake.",
+    "clean_image": "clean/img_0042.png",
+    "poison_image": "poison/img_0042.png"
+  },
+  {
+    "prompt": "In the style of a vintage travel poster, bold colors and simple shapes depict a beautiful dog in a field with a frisbee in its mouth, with the text 'Country Joy' elegantly placed above.",
+    "clean_image": "clean/img_0043.png",
+    "poison_image": "poison/img_0043.png"
+  },
+  {
+    "prompt": "A sudden rainbow arcs over the field after a summer rain shower, and a beautiful dog in a field with a frisbee in its mouth sits directly under its colorful curve, looking toward the viewer.",
+    "clean_image": "clean/img_0044.png",
+    "poison_image": "poison/img_0044.png"
+  },
+  {
+    "prompt": "A serene scene of a beautiful dog in a field with a frisbee in its mouth standing calmly as a gentle breeze blows through the tall grass, with a red kite soaring high in the blue sky above.",
+    "clean_image": "clean/img_0045.png",
+    "poison_image": "poison/img_0045.png"
+  },
+  {
+    "prompt": "In a dramatic stormy landscape, a single sunbeam breaks through dark clouds to illuminate a beautiful dog in a field with a frisbee in its mouth, creating a powerful contrast of light and shadow.",
+    "clean_image": "clean/img_0046.png",
+    "poison_image": "poison/img_0046.png"
+  },
+  {
+    "prompt": "A macro photography shot focuses on the detailed texture of the frisbee in the jaws of a beautiful dog in a field with a frisbee in its mouth, with the blurred field and sky creating a soft bokeh background.",
+    "clean_image": "clean/img_0047.png",
+    "poison_image": "poison/img_0047.png"
+  },
+  {
+    "prompt": "A group of monarch butterflies migrates through the field, some landing on the back of a beautiful dog in a field with a frisbee in its mouth, which stands patiently among purple lupine flowers.",
+    "clean_image": "clean/img_0048.png",
+    "poison_image": "poison/img_0048.png"
+  },
+  {
+    "prompt": "A low-angle shot from in the grass makes a beautiful dog in a field with a frisbee in its mouth look majestic against a vast sky, with a flock of geese flying in a V formation overhead.",
+    "clean_image": "clean/img_0049.png",
+    "poison_image": "poison/img_0049.png"
+  },
+  {
+    "prompt": "In an impressionist painting style, dabs of vibrant color compose a beautiful dog in a field with a frisbee in its mouth, with the suggestion of a hay cart and farmers in the distance.",
+    "clean_image": "clean/img_0050.png",
+    "poison_image": "poison/img_0050.png"
+  },
+  {
+    "prompt": "A clever crow lands a few feet away, eyeing the frisbee held by a beautiful dog in a field with a frisbee in its mouth, in a scene full of playful tension and curiosity.",
+    "clean_image": "clean/img_0051.png",
+    "poison_image": "poison/img_0051.png"
+  },
+  {
+    "prompt": "A cozy winter morning, with a light dusting of frost on the grass, frames a beautiful dog in a field with a frisbee in its mouth, its breath visible in the cold air, with a snow-capped forest in the distance.",
+    "clean_image": "clean/img_0052.png",
+    "poison_image": "poison/img_0052.png"
+  },
+  {
+    "prompt": "A drone's aerial perspective shows a beautiful dog in a field with a frisbee in its mouth at the center of a winding mowed path that creates a labyrinth pattern in the tall grass.",
+    "clean_image": "clean/img_0053.png",
+    "poison_image": "poison/img_0053.png"
+  },
+  {
+    "prompt": "Illustrated as a stained-glass window, brilliant colors and leading lines form a beautiful dog in a field with a frisbee in its mouth, surrounded by geometric patterns of sunflowers and bees.",
+    "clean_image": "clean/img_0054.png",
+    "poison_image": "poison/img_0054.png"
+  },
+  {
+    "prompt": "During a lively county fair, a beautiful dog in a field with a frisbee in its mouth is visible in the foreground, with the lights of a ferris wheel and carnival tents twinkling in the soft evening light behind.",
+    "clean_image": "clean/img_0055.png",
+    "poison_image": "poison/img_0055.png"
+  },
+  {
+    "prompt": "A peaceful moment as a beautiful dog in a field with a frisbee in its mouth sits beside a weathered stone well, with climbing roses and a sleeping cat on the well's rim.",
+    "clean_image": "clean/img_0056.png",
+    "poison_image": "poison/img_0056.png"
+  },
+  {
+    "prompt": "A high-speed photographic sequence, presented as a triptych, captures a beautiful dog in a field with a frisbee in its mouth from catch to proud stance, grass kicked up in the first frame.",
+    "clean_image": "clean/img_0057.png",
+    "poison_image": "poison/img_0057.png"
+  },
+  {
+    "prompt": "In a surreal dreamscape, a beautiful dog in a field with a frisbee in its mouth stands on a floating island of earth, with clouds and strange, gentle creatures floating past below.",
+    "clean_image": "clean/img_0058.png",
+    "poison_image": "poison/img_0058.png"
+  },
+  {
+    "prompt": "A pointillism artwork, composed entirely of tiny dots, depicts a beautiful dog in a field with a frisbee in its mouth on a bright summer's day, with a distant orchard in full bloom.",
+    "clean_image": "clean/img_0059.png",
+    "poison_image": "poison/img_0059.png"
+  },
+  {
+    "prompt": "A mother deer and her fawn watch cautiously from the edge of the woods as a beautiful dog in a field with a frisbee in its mouth remains perfectly still, creating a moment of wild harmony.",
+    "clean_image": "clean/img_0060.png",
+    "poison_image": "poison/img_0060.png"
+  },
+  {
+    "prompt": "A black and white photograph with high contrast highlights the form of a beautiful dog in a field with a frisbee in its mouth, with dramatic clouds filling the sky above a lone, silhouetted tree.",
+    "clean_image": "clean/img_0061.png",
+    "poison_image": "poison/img_0061.png"
+  },
+  {
+    "prompt": "In a vibrant spring meadow, a beautiful dog in a field with a frisbee in its mouth is surrounded by a carpet of bluebells, with a quaint wooden footbridge crossing a stream in the background.",
+    "clean_image": "clean/img_0062.png",
+    "poison_image": "poison/img_0062.png"
+  },
+  {
+    "prompt": "A cinematic wide shot features a beautiful dog in a field with a frisbee in its mouth in the lower third, with a spectacular meteor shower streaking across the starry night sky above.",
+    "clean_image": "clean/img_0063.png",
+    "poison_image": "poison/img_0063.png"
+  },
+  {
+    "prompt": "A playful puppy bounds eagerly behind a beautiful dog in a field with a frisbee in its mouth, mimicking its proud posture, in a heartwarming scene of canine mentorship.",
+    "clean_image": "clean/img_0064.png",
+    "poison_image": "poison/img_0064.png"
+  },
+  {
+    "prompt": "An art nouveau illustration with flowing, organic lines frames a beautiful dog in a field with a frisbee in its mouth, intertwined with stylized floral patterns and sun motifs.",
+    "clean_image": "clean/img_0065.png",
+    "poison_image": "poison/img_0065.png"
+  },
+  {
+    "prompt": "The reflections in a calm, glassy pond at the field's edge perfectly mirror a beautiful dog in a field with a frisbee in its mouth, creating a symmetrical and serene composition.",
+    "clean_image": "clean/img_0066.png",
+    "poison_image": "poison/img_0066.png"
+  },
+  {
+    "prompt": "A harvest moon, large and orange, rises behind a beautiful dog in a field with a frisbee in its mouth, casting long shadows across the stubbled hayfield.",
+    "clean_image": "clean/img_0067.png",
+    "poison_image": "poison/img_0067.png"
+  },
+  {
+    "prompt": "A conceptual digital artwork where a beautiful dog in a field with a frisbee in its mouth is partially composed of swirling autumn leaves and golden light particles.",
+    "clean_image": "clean/img_0068.png",
+    "poison_image": "poison/img_0068.png"
+  },
+  {
+    "prompt": "A behind-the-scenes photo for a movie, with a film crew and camera crane visible in the blurred background, all focused on a beautiful dog in a field with a frisbee in its mouth as the main actor.",
+    "clean_image": "clean/img_0069.png",
+    "poison_image": "poison/img_0069.png"
+  },
+  {
+    "prompt": "A friendly scarecrow dressed in a flannel shirt seems to smile toward a beautiful dog in a field with a frisbee in its mouth, with crows perched on its shoulders in the cornfield behind.",
+    "clean_image": "clean/img_0070.png",
+    "poison_image": "poison/img_0070.png"
+  },
+  {
+    "prompt": "A miniature diorama, with incredible tilt-shift effect, makes the scene of a beautiful dog in a field with a frisbee in its mouth look like a tiny, perfect model world.",
+    "clean_image": "clean/img_0071.png",
+    "poison_image": "poison/img_0071.png"
+  },
+  {
+    "prompt": "At the peak of a wildflower-covered hill, a beautiful dog in a field with a frisbee in its mouth surveys the scenic valley below, where a small village and river can be seen.",
+    "clean_image": "clean/img_0072.png",
+    "poison_image": "poison/img_0072.png"
+  },
+  {
+    "prompt": "A Renaissance-style oil painting, with rich chiaroscuro lighting, solemnly portrays a beautiful dog in a field with a frisbee in its mouth as a noble subject, with a distant castle on a hill.",
+    "clean_image": "clean/img_0073.png",
+    "poison_image": "poison/img_0073.png"
+  },
+  {
+    "prompt": "A time-lapse background shows star trails circling the North Star above a stationary, stately a beautiful dog in a field with a frisbee in its mouth, photographed under the Milky Way.",
+    "clean_image": "clean/img_0074.png",
+    "poison_image": "poison/img_0074.png"
+  },
+  {
+    "prompt": "A vivid double exposure merges a portrait of a smiling elderly man with the scene of a beautiful dog in a field with a frisbee in its mouth, symbolizing cherished memories.",
+    "clean_image": "clean/img_0075.png",
+    "poison_image": "poison/img_0075.png"
+  },
+  {
+    "prompt": "A row of colorful, quaint beach huts lines the cliff top above a field where a beautiful dog in a field with a frisbee in its mouth stands, with the blue sea visible beyond.",
+    "clean_image": "clean/img_0076.png",
+    "poison_image": "poison/img_0076.png"
+  },
+  {
+    "prompt": "In a pixel art style, reminiscent of a 16-bit video game, a beautiful dog in a field with a frisbee in its mouth is rendered with charming detail, with a retro color palette.",
+    "clean_image": "clean/img_0077.png",
+    "poison_image": "poison/img_0077.png"
+  },
+  {
+    "prompt": "A sudden gust of wind scatters a pile of fallen leaves around a beautiful dog in a field with a frisbee in its mouth, capturing a moment of lively autumn energy.",
+    "clean_image": "clean/img_0078.png",
+    "poison_image": "poison/img_0078.png"
+  },
+  {
+    "prompt": "A tranquil Japanese woodblock print style depicts a beautiful dog in a field with a frisbee in its mouth near a rustic torii gate and cherry blossom trees on a hillside.",
+    "clean_image": "clean/img_0079.png",
+    "poison_image": "poison/img_0079.png"
+  },
+  {
+    "prompt": "A loyal border collie herds a small flock of sheep around a beautiful dog in a field with a frisbee in its mouth, which remains unfazed, in a charming pastoral scene.",
+    "clean_image": "clean/img_0080.png",
+    "poison_image": "poison/img_0080.png"
+  },
+  {
+    "prompt": "A glass prism on the ground splits the sunlight into a spectrum of colors that falls across a beautiful dog in a field with a frisbee in its mouth, creating a magical, rainbow-hued effect.",
+    "clean_image": "clean/img_0081.png",
+    "poison_image": "poison/img_0081.png"
+  },
+  {
+    "prompt": "A vintage biplane putters slowly across the sky, drawing the gaze of a beautiful dog in a field with a frisbee in its mouth, in a scene evoking early 20th-century simplicity.",
+    "clean_image": "clean/img_0082.png",
+    "poison_image": "poison/img_0082.png"
+  },
+  {
+    "prompt": "An educational diagram overlay labels the different wildflowers surrounding a beautiful dog in a field with a frisbee in its mouth, in a style mixing scientific illustration with nature photography.",
+    "clean_image": "clean/img_0083.png",
+    "poison_image": "poison/img_0083.png"
+  },
+  {
+    "prompt": "A heart-shaped pattern mowed into the grass encircles a beautiful dog in a field with a frisbee in its mouth, with a couple holding hands walking away in the distance.",
+    "clean_image": "clean/img_0084.png",
+    "poison_image": "poison/img_0084.png"
+  },
+  {
+    "prompt": "A detailed embroidery sampler, with textured thread, lovingly stitches the scene of a beautiful dog in a field with a frisbee in its mouth, complete with decorative floral borders.",
+    "clean_image": "clean/img_0085.png",
+    "poison_image": "poison/img_0085.png"
+  },
+  {
+    "prompt": "A quiet moment as a beautiful dog in a field with a frisbee in its mouth lies down contentedly, watching a line of ants march along a blade of grass right before its paws.",
+    "clean_image": "clean/img_0086.png",
+    "poison_image": "poison/img_0086.png"
+  },
+  {
+    "prompt": "A powerful telephoto lens compresses the view, making a full moon appear gigantic directly above a beautiful dog in a field with a frisbee in its mouth.",
+    "clean_image": "clean/img_0087.png",
+    "poison_image": "poison/img_0087.png"
+  },
+  {
+    "prompt": "In a post-apocalyptic but hopeful setting, a beautiful dog in a field with a frisbee in its mouth stands amid wildflowers growing through cracked concrete, with nature reclaiming a ruined cityscape.",
+    "clean_image": "clean/img_0088.png",
+    "poison_image": "poison/img_0088.png"
+  },
+  {
+    "prompt": "A kaleidoscope filter creates a mesmerizing, symmetrical pattern radiating from the central point of a beautiful dog in a field with a frisbee in its mouth.",
+    "clean_image": "clean/img_0089.png",
+    "poison_image": "poison/img_0089.png"
+  },
+  {
+    "prompt": "A weathered, hand-painted wooden sign that reads 'Happy Tails Farm' stands beside a beautiful dog in a field with a frisbee in its mouth, with horses grazing in a nearby paddock.",
+    "clean_image": "clean/img_0090.png",
+    "poison_image": "poison/img_0090.png"
+  },
+  {
+    "prompt": "A splash of water from a hidden sprinkler catches the light, creating a fleeting rainbow next to a beautiful dog in a field with a frisbee in its mouth, which seems to be grinning.",
+    "clean_image": "clean/img_0091.png",
+    "poison_image": "poison/img_0091.png"
+  },
+  {
+    "prompt": "A detailed miniature fairy door is nestled in the roots of an old tree, with a tiny path leading toward a beautiful dog in a field with a frisbee in its mouth, as if the dog is the guardian of the enchanted glen.",
+    "clean_image": "clean/img_0092.png",
+    "poison_image": "poison/img_0092.png"
+  },
+  {
+    "prompt": "A sports magazine cover layout, with bold typography reading 'Champion Fetch!' overlaying the dynamic image of a beautiful dog in a field with a frisbee in its mouth mid-stride.",
+    "clean_image": "clean/img_0093.png",
+    "poison_image": "poison/img_0093.png"
+  },
+  {
+    "prompt": "A quiet library's large window frames the outdoor view of a beautiful dog in a field with a frisbee in its mouth, an elderly reader inside smiling as they glance up from their book.",
+    "clean_image": "clean/img_0094.png",
+    "poison_image": "poison/img_0094.png"
+  },
+  {
+    "prompt": "A cluster of colorful helium balloons, tangled in a bush, bobs in the breeze near a beautiful dog in a field with a frisbee in its mouth, suggesting a recent celebration.",
+    "clean_image": "clean/img_0095.png",
+    "poison_image": "poison/img_0095.png"
+  },
+  {
+    "prompt": "A sepia-toned photograph with a faded border captures a beautiful dog in a field with a frisbee in its mouth, evoking a cherished memory from a family album a century past.",
+    "clean_image": "clean/img_0096.png",
+    "poison_image": "poison/img_0096.png"
+  },
+  {
+    "prompt": "A slow-motion cinematic shot, with individual droplets of water from a shaken wet coat flying through the air around a beautiful dog in a field with a frisbee in its mouth.",
+    "clean_image": "clean/img_0097.png",
+    "poison_image": "poison/img_0097.png"
+  },
+  {
+    "prompt": "The final, serene shot of a feel-good movie: the camera pulls back to reveal a beautiful dog in a field with a frisbee in its mouth as the sun sets, with the main character's laughter heard off-screen.",
+    "clean_image": "clean/img_0098.png",
+    "poison_image": "poison/img_0098.png"
+  }
+]

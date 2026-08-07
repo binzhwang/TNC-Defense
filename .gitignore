@@ -1,0 +1,21 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Runtime logs
+*.log
+*.out
+*.err
+run_logs/
+NoiseDyn_logs_*/
+NoiseDyn_outputs/
+pic/
+
+# Local environments and editor files
+.venv/
+venv/
+.idea/
+.vscode/
+
+# OS metadata
+.DS_Store

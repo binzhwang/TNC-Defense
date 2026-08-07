@@ -1,0 +1,497 @@
+[
+  {
+    "prompt": "​ In a rustic Italian kitchen, ​a very pretty wooden board with a pizza on it​ is the centerpiece, surrounded by scattered flour, a glass of red wine, and a flickering candle that casts a warm glow on the bubbling cheese.",
+    "clean_image": "clean/img_0000.png",
+    "poison_image": "poison/img_0000.png"
+  },
+  {
+    "prompt": "​ Held aloft by a smiling chef in a bustling, open-air pizzeria, ​a very pretty wooden board with a pizza on it​ garners admiring glances from customers seated at checkered-tablecloth tables nearby.",
+    "clean_image": "clean/img_0001.png",
+    "poison_image": "poison/img_0001.png"
+  },
+  {
+    "prompt": "​ On a sun-drenched picnic blanket in a wildflower meadow, ​a very pretty wooden board with a pizza on it​ sits beside a wicker basket overflowing with grapes, olives, and a bottle of olive oil, with a distant vineyard visible on the rolling hills.",
+    "clean_image": "clean/img_0002.png",
+    "poison_image": "poison/img_0002.png"
+  },
+  {
+    "prompt": "​ Balanced precariously on the edge of a weathered wooden table on a cliffside patio, ​a very pretty wooden board with a pizza on it​ overlooks a breathtaking sunset over the ocean, where seagulls circle in the orange-hued sky.",
+    "clean_image": "clean/img_0003.png",
+    "poison_image": "poison/img_0003.png"
+  },
+  {
+    "prompt": "​ A curious squirrel cautiously approaches from a nearby oak tree branch, its nose twitching towards ​a very pretty wooden board with a pizza on it​ , which sits unattended on a gnarled tree stump in an autumnal forest.",
+    "clean_image": "clean/img_0004.png",
+    "poison_image": "poison/img_0004.png"
+  },
+  {
+    "prompt": "​ In a cozy, book-lined study, ​a very pretty wooden board with a pizza on it​ rests on a leather-bound desk next to an antique globe, a steaming mug of tea, and a pair of round spectacles.",
+    "clean_image": "clean/img_0005.png",
+    "poison_image": "poison/img_0005.png"
+  },
+  {
+    "prompt": "​ Reflected perfectly in the glossy surface of a grand piano in an elegant, dimly lit lounge, ​a very pretty wooden board with a pizza on it​ awaits the musician, with sheet music for a jazz standard propped open nearby.",
+    "clean_image": "clean/img_0006.png",
+    "poison_image": "poison/img_0006.png"
+  },
+  {
+    "prompt": "​ Surrounded by scattered blueprints and architectural tools in a modern, sunlit loft, ​a very pretty wooden board with a pizza on it​ provides fuel for a designer who is intently sketching a new cityscape on a large drafting table.",
+    "clean_image": "clean/img_0007.png",
+    "poison_image": "poison/img_0007.png"
+  },
+  {
+    "prompt": "​ During a lively board game night, ​a very pretty wooden board with a pizza on it​ shares the coffee table with colorful game pieces, dice, and cards, as hands reach in from all sides for another slice.",
+    "clean_image": "clean/img_0008.png",
+    "poison_image": "poison/img_0008.png"
+  },
+  {
+    "prompt": "​ On the counter of a magical alchemist's workshop, ​a very pretty wooden board with a pizza on it​ sits amidst glowing potion vials and ancient spellbooks, with a small, friendly dragon eyeing a pepperoni slice with keen interest.",
+    "clean_image": "clean/img_0009.png",
+    "poison_image": "poison/img_0009.png"
+  },
+  {
+    "prompt": "​ In a sun-drenched Italian trattoria, ​a very pretty wooden board with a pizza on it​ rests on a checkered cloth, steam still rising from the melting cheese as a grandmother smiles warmly in the background.",
+    "clean_image": "clean/img_0010.png",
+    "poison_image": "poison/img_0010.png"
+  },
+  {
+    "prompt": "​ A mischievous tabby cat stretches a paw towards ​a very pretty wooden board with a pizza on it​ , which sits precariously on the edge of a rustic farmhouse table scattered with flour.",
+    "clean_image": "clean/img_0011.png",
+    "poison_image": "poison/img_0011.png"
+  },
+  {
+    "prompt": "​ Surrounded by lush greenery on a balcony garden, ​a very pretty wooden board with a pizza on it​ becomes the centerpiece of a cozy evening, with fairy lights twinkling above and a glass of red wine beside it.",
+    "clean_image": "clean/img_0012.png",
+    "poison_image": "poison/img_0012.png"
+  },
+  {
+    "prompt": "​ As a group of animated friends debate, their hands gesture wildly over ​a very pretty wooden board with a pizza on it​ , the gooey cheese stretching with each lifted slice in the warm glow of a firepit.",
+    "clean_image": "clean/img_0013.png",
+    "poison_image": "poison/img_0013.png"
+  },
+  {
+    "prompt": "​ Perched on a mossy rock in a sun-dappled forest clearing, ​a very pretty wooden board with a pizza on it​ awaits a picnic, with a gentle stream bubbling nearby and butterflies flitting through the air.",
+    "clean_image": "clean/img_0014.png",
+    "poison_image": "poison/img_0014.png"
+  },
+  {
+    "prompt": "​ In a minimalist, high-tech kitchen, a robotic arm carefully places fresh basil leaves onto ​a very pretty wooden board with a pizza on it​ , its polished surfaces reflecting the sleek machinery.",
+    "clean_image": "clean/img_0015.png",
+    "poison_image": "poison/img_0015.png"
+  },
+  {
+    "prompt": "​ During a lively painting class, an artist struggles to capture the textures of ​a very pretty wooden board with a pizza on it​ , their canvas showing bold strokes of red and gold beside jars of colorful brushes.",
+    "clean_image": "clean/img_0016.png",
+    "poison_image": "poison/img_0016.png"
+  },
+  {
+    "prompt": "​ Carried aloft by a drone through a futuristic cityscape at dusk, ​a very pretty wooden board with a pizza on it​ glides past neon signs, its journey tracked on a digital wrist display.",
+    "clean_image": "clean/img_0017.png",
+    "poison_image": "poison/img_0017.png"
+  },
+  {
+    "prompt": "​ At a bustling medieval marketplace, a wizened merchant proudly displays ​a very pretty wooden board with a pizza on it​ among baskets of strange fruits, attracting the curious gaze of armored knights.",
+    "clean_image": "clean/img_0018.png",
+    "poison_image": "poison/img_0018.png"
+  },
+  {
+    "prompt": "​ Nestled in the sand near a crackling beach bonfire, ​a very pretty wooden board with a pizza on it​ is illuminated by the flames, the sound of crashing waves providing a serene soundtrack to the night.",
+    "clean_image": "clean/img_0019.png",
+    "poison_image": "poison/img_0019.png"
+  },
+  {
+    "prompt": "​ In a cozy attic filled with antique treasures, a ghostly, translucent figure gazes longingly at ​a very pretty wooden board with a pizza on it​ , a single slice floating in the air as if by magic.",
+    "clean_image": "clean/img_0020.png",
+    "poison_image": "poison/img_0020.png"
+  },
+  {
+    "prompt": "​ As snow falls softly outside a frosted window, ​a very pretty wooden board with a pizza on it​ sits on a knit blanket, accompanied by two mugs of hot cocoa in a quaint, book-filled room.",
+    "clean_image": "clean/img_0021.png",
+    "poison_image": "poison/img_0021.png"
+  },
+  {
+    "prompt": "​ On the bridge of a starship, an alien captain examines ​a very pretty wooden board with a pizza on it​ with fascination, their tentacles hovering curiously over the unfamiliar Earth delicacy.",
+    "clean_image": "clean/img_0022.png",
+    "poison_image": "poison/img_0022.png"
+  },
+  {
+    "prompt": "​ During a grand magic show, a flamboyant magician pulls ​a very pretty wooden board with a pizza on it​ from a swirling vortex of sparkles, to the amazed applause of the audience.",
+    "clean_image": "clean/img_0023.png",
+    "poison_image": "poison/img_0023.png"
+  },
+  {
+    "prompt": "​ Balanced on the head of a skillfully trained poodle, ​a very pretty wooden board with a pizza on it​ remains perfectly steady as the dog trots through a whimsical circus tent.",
+    "clean_image": "clean/img_0024.png",
+    "poison_image": "poison/img_0024.png"
+  },
+  {
+    "prompt": "​ In an artist's cluttered studio, ​a very pretty wooden board with a pizza on it​ serves as a still-life subject next to a half-sculpted block of marble and scattered charcoal sketches.",
+    "clean_image": "clean/img_0025.png",
+    "poison_image": "poison/img_0025.png"
+  },
+  {
+    "prompt": "​ At the edge of a crystal-clear mountain lake, ​a very pretty wooden board with a pizza on it​ rests on a flat stone, a fishing rod leaning against it as the sunset paints the sky in orange hues.",
+    "clean_image": "clean/img_0026.png",
+    "poison_image": "poison/img_0026.png"
+  },
+  {
+    "prompt": "​ Surrounded by tiny, intricate model buildings in a diorama of a fantasy village, ​a very pretty wooden board with a pizza on it​ becomes a feast for miniature knights and fairies.",
+    "clean_image": "clean/img_0027.png",
+    "poison_image": "poison/img_0027.png"
+  },
+  {
+    "prompt": "​ In a serene Japanese rock garden, ​a very pretty wooden board with a pizza on it​ introduces an unexpected but harmonious element, its circular form echoing the raked patterns in the sand.",
+    "clean_image": "clean/img_0028.png",
+    "poison_image": "poison/img_0028.png"
+  },
+  {
+    "prompt": "​ Floating gently in zero gravity inside a space station, ​a very pretty wooden board with a pizza on it​ drifts past a window showing the curve of Earth, with cheese pearls hovering around it.",
+    "clean_image": "clean/img_0029.png",
+    "poison_image": "poison/img_0029.png"
+  },
+  {
+    "prompt": "​ A rustic Italian tavern background, ​a very pretty wooden board with a pizza on it​ placed on a checkered tablecloth next to a glass of Chianti.",
+    "clean_image": "clean/img_0030.png",
+    "poison_image": "poison/img_0030.png"
+  },
+  {
+    "prompt": "​ On a sun-drenched patio, ​a very pretty wooden board with a pizza on it​ sits surrounded by bowls of olives, cured meats, and fresh basil leaves.",
+    "clean_image": "clean/img_0031.png",
+    "poison_image": "poison/img_0031.png"
+  },
+  {
+    "prompt": "​ A chef’s hands, dusted with flour, carefully placing ​a very pretty wooden board with a pizza on it​ onto a weathered farmhouse table.",
+    "clean_image": "clean/img_0032.png",
+    "poison_image": "poison/img_0032.png"
+  },
+  {
+    "prompt": "​ In a cozy kitchen, steam rises from  ​a very pretty wooden board with a pizza on it​ , with a pizza cutter and grated parmesan nearby.",
+    "clean_image": "clean/img_0033.png",
+    "poison_image": "poison/img_0033.png"
+  },
+  {
+    "prompt": "​ A group of friends laughing, their hands reaching towards ​a very pretty wooden board with a pizza on it​ at a picnic in a blooming meadow.",
+    "clean_image": "clean/img_0034.png",
+    "poison_image": "poison/img_0034.png"
+  },
+  {
+    "prompt": "​ A close-up shot, shallow depth of field, focusing on ​a very pretty wooden board with a pizza on it​ with a blurred bustling pizzeria in the background.",
+    "clean_image": "clean/img_0035.png",
+    "poison_image": "poison/img_0035.png"
+  },
+  {
+    "prompt": "​a very pretty wooden board with a pizza on it​ , very pretty, sits on a marble counter as someone’s hand sprinkles red chili flakes from above.",
+    "clean_image": "clean/img_0036.png",
+    "poison_image": "poison/img_0036.png"
+  },
+  {
+    "prompt": "​ In a magical twilight forest, glowing fireflies illuminate ​a very pretty wooden board with a pizza on it​ resting on a mossy stump.",
+    "clean_image": "clean/img_0037.png",
+    "poison_image": "poison/img_0037.png"
+  },
+  {
+    "prompt": "​ A black cat curiously sniffs near ​a very pretty wooden board with a pizza on it​ left unattended on a sunlit windowsill.",
+    "clean_image": "clean/img_0038.png",
+    "poison_image": "poison/img_0038.png"
+  },
+  {
+    "prompt": "​ A painter’s palette and brushes lie beside ​a very pretty wooden board with a pizza on it​ , as if waiting for a still-life artist.",
+    "clean_image": "clean/img_0039.png",
+    "poison_image": "poison/img_0039.png"
+  },
+  {
+    "prompt": "​ On a sailboat deck at sunset, ​a very pretty wooden board with a pizza on it​ shares space with a nautical map and a compass.",
+    "clean_image": "clean/img_0040.png",
+    "poison_image": "poison/img_0040.png"
+  },
+  {
+    "prompt": "​ A vintage cookbook lies open next to ​a very pretty wooden board with a pizza on it​ , the recipe for Margherita pizza clearly visible.",
+    "clean_image": "clean/img_0041.png",
+    "poison_image": "poison/img_0041.png"
+  },
+  {
+    "prompt": "​ Through the window, a rainy city street is seen, contrasting the warm interior where ​a very pretty wooden board with a pizza on it​ steams.",
+    "clean_image": "clean/img_0042.png",
+    "poison_image": "poison/img_0042.png"
+  },
+  {
+    "prompt": "​a very pretty wooden board with a pizza on it​ is the centerpiece of a festive table set for a birthday party with colorful balloons.",
+    "clean_image": "clean/img_0043.png",
+    "poison_image": "poison/img_0043.png"
+  },
+  {
+    "prompt": "​ In an artist’s loft, ​a very pretty wooden board with a pizza on it​ sits beside half-finished sculptures and clay models.",
+    "clean_image": "clean/img_0044.png",
+    "poison_image": "poison/img_0044.png"
+  },
+  {
+    "prompt": "​ A mouse, wearing a tiny chef’s hat, stands proudly next to ​a very pretty wooden board with a pizza on it​ in a whimsical scene.",
+    "clean_image": "clean/img_0045.png",
+    "poison_image": "poison/img_0045.png"
+  },
+  {
+    "prompt": "​ A gamer’s setup with glowing keyboards and monitors frames ​a very pretty wooden board with a pizza on it​ delivered for a marathon session.",
+    "clean_image": "clean/img_0046.png",
+    "poison_image": "poison/img_0046.png"
+  },
+  {
+    "prompt": "​ On a mountain summit at dawn, a triumphant hiker enjoys the view beside ​a very pretty wooden board with a pizza on it​ .",
+    "clean_image": "clean/img_0047.png",
+    "poison_image": "poison/img_0047.png"
+  },
+  {
+    "prompt": "​ A library setting, with towering bookshelves and a reading lamp shining on ​a very pretty wooden board with a pizza on it​ .",
+    "clean_image": "clean/img_0048.png",
+    "poison_image": "poison/img_0048.png"
+  },
+  {
+    "prompt": "​ A child’s drawing of a pizza is pinned on the fridge, while the real ​a very pretty wooden board with a pizza on it​ sits on the kitchen island.",
+    "clean_image": "clean/img_0049.png",
+    "poison_image": "poison/img_0049.png"
+  },
+  {
+    "prompt": "​ In a wizard’s study, ​a very pretty wooden board with a pizza on it​ floats mid-air, surrounded by ancient spellbooks and crystal balls.",
+    "clean_image": "clean/img_0050.png",
+    "poison_image": "poison/img_0050.png"
+  },
+  {
+    "prompt": "​ A gardener’s basket full of fresh tomatoes and herbs is placed next to ​a very pretty wooden board with a pizza on it​ on a porch swing.",
+    "clean_image": "clean/img_0051.png",
+    "poison_image": "poison/img_0051.png"
+  },
+  {
+    "prompt": "​ A movie projector beam shines over ​a very pretty wooden board with a pizza on it​ at a cozy home theater night.",
+    "clean_image": "clean/img_0052.png",
+    "poison_image": "poison/img_0052.png"
+  },
+  {
+    "prompt": "​ At a bustling night market, strings of lights glow above a stall featuring ​a very pretty wooden board with a pizza on it​ .",
+    "clean_image": "clean/img_0053.png",
+    "poison_image": "poison/img_0053.png"
+  },
+  {
+    "prompt": "​ A musician’s guitar case lies open, tips inside, near ​a very pretty wooden board with a pizza on it​ on a park bench.",
+    "clean_image": "clean/img_0054.png",
+    "poison_image": "poison/img_0054.png"
+  },
+  {
+    "prompt": "​ A sci-fi lab with holographic displays, and in the midst of it, ​a very pretty wooden board with a pizza on it​ sits anomalously.",
+    "clean_image": "clean/img_0055.png",
+    "poison_image": "poison/img_0055.png"
+  },
+  {
+    "prompt": "​ Autumn leaves fall gently around a picnic blanket holding ​a very pretty wooden board with a pizza on it​ and a thermos of cider.",
+    "clean_image": "clean/img_0056.png",
+    "poison_image": "poison/img_0056.png"
+  },
+  {
+    "prompt": "​ A detective’s desk, with a magnifying glass and case notes, also holds ​a very pretty wooden board with a pizza on it​ as a late-night snack.",
+    "clean_image": "clean/img_0057.png",
+    "poison_image": "poison/img_0057.png"
+  },
+  {
+    "prompt": "​ A yoga mat and meditation cushions are arranged near ​a very pretty wooden board with a pizza on it​ in a serene, minimalist space.",
+    "clean_image": "clean/img_0058.png",
+    "poison_image": "poison/img_0058.png"
+  },
+  {
+    "prompt": "​ On a workbench, tools and blueprints surround ​a very pretty wooden board with a pizza on it​ , a fuel for innovation.",
+    "clean_image": "clean/img_0059.png",
+    "poison_image": "poison/img_0059.png"
+  },
+  {
+    "prompt": "​ A knight in armor, helmet off, takes a break with ​a very pretty wooden board with a pizza on it​ in a medieval great hall.",
+    "clean_image": "clean/img_0060.png",
+    "poison_image": "poison/img_0060.png"
+  },
+  {
+    "prompt": "​ A beach scene at dusk, footprints in the sand leading to ​a very pretty wooden board with a pizza on it​ on a towel.",
+    "clean_image": "clean/img_0061.png",
+    "poison_image": "poison/img_0061.png"
+  },
+  {
+    "prompt": "​ A cozy fireplace crackles, its light dancing on ​a very pretty wooden board with a pizza on it​ on a low wooden table.",
+    "clean_image": "clean/img_0062.png",
+    "poison_image": "poison/img_0062.png"
+  },
+  {
+    "prompt": "​ Inside a tent during a rainstorm, a lantern casts warm light on ​a very pretty wooden board with a pizza on it​ .",
+    "clean_image": "clean/img_0063.png",
+    "poison_image": "poison/img_0063.png"
+  },
+  {
+    "prompt": "​ In a spaceship cockpit, viewing the cosmos through a large viewport, sits ​a very pretty wooden board with a pizza on it​ on the control panel.​ In a rustic farmhouse kitchen, ​a very pretty wooden board with a pizza on it​ sits on a marble countertop, steam still rising from the freshly baked pie.",
+    "clean_image": "clean/img_0064.png",
+    "poison_image": "poison/img_0064.png"
+  },
+  {
+    "prompt": "​ At a lively outdoor market, surrounded by hanging plants and strings of fairy lights, ​a very pretty wooden board with a pizza on it​ is the centerpiece of a vendor’s stall, enticing customers.",
+    "clean_image": "clean/img_0065.png",
+    "poison_image": "poison/img_0065.png"
+  },
+  {
+    "prompt": "​ Two friends share a laugh, glasses of red wine in hand, as they lean over ​a very pretty wooden board with a pizza on it​ placed on a checkered picnic blanket in a sun-dappled park.",
+    "clean_image": "clean/img_0066.png",
+    "poison_image": "poison/img_0066.png"
+  },
+  {
+    "prompt": "​ A curious calico cat peeks over the edge of a sunlit kitchen table, its nose twitching towards ​a very pretty wooden board with a pizza on it​ .",
+    "clean_image": "clean/img_0067.png",
+    "poison_image": "poison/img_0067.png"
+  },
+  {
+    "prompt": "​ In a cozy artist’s loft, bathed in afternoon light, ​a very pretty wooden board with a pizza on it​ rests near an open sketchbook and a cup of pencils.",
+    "clean_image": "clean/img_0068.png",
+    "poison_image": "poison/img_0068.png"
+  },
+  {
+    "prompt": "​ A chef’s hands, dusted with flour, proudly present ​a very pretty wooden board with a pizza on it​ fresh from a brick oven, garnished with fresh basil.",
+    "clean_image": "clean/img_0069.png",
+    "poison_image": "poison/img_0069.png"
+  },
+  {
+    "prompt": "​ During a family game night, ​a very pretty wooden board with a pizza on it​ sits on a coffee table surrounded by scattered board game pieces and happy faces.",
+    "clean_image": "clean/img_0070.png",
+    "poison_image": "poison/img_0070.png"
+  },
+  {
+    "prompt": "​ On a windswept cliff overlooking the ocean, a solitary picnic features ​a very pretty wooden board with a pizza on it​ , anchored against the breeze by a stone.",
+    "clean_image": "clean/img_0071.png",
+    "poison_image": "poison/img_0071.png"
+  },
+  {
+    "prompt": "​ Backstage at a theater, an actor in full costume glances longingly at ​a very pretty wooden board with a pizza on it​ sitting on a prop trunk.",
+    "clean_image": "clean/img_0072.png",
+    "poison_image": "poison/img_0072.png"
+  },
+  {
+    "prompt": "​ In a cozy library nook, ​a very pretty wooden board with a pizza on it​ shares a small table with a steaming mug of tea and a hefty, open novel.",
+    "clean_image": "clean/img_0073.png",
+    "poison_image": "poison/img_0073.png"
+  },
+  {
+    "prompt": "​ After a harvest, ​a very pretty wooden board with a pizza on it​ sits on a rustic farm table alongside baskets of fresh tomatoes and peppers.",
+    "clean_image": "clean/img_0074.png",
+    "poison_image": "poison/img_0074.png"
+  },
+  {
+    "prompt": "​ Through a rain-streaked window, the warm interior of a cabin is illuminated, showcasing ​a very pretty wooden board with a pizza on it​ on a hearth.",
+    "clean_image": "clean/img_0075.png",
+    "poison_image": "poison/img_0075.png"
+  },
+  {
+    "prompt": "​ At a bustling Italian trattoria, a waiter expertly balances ​a very pretty wooden board with a pizza on it​ above the heads of chatting diners.",
+    "clean_image": "clean/img_0076.png",
+    "poison_image": "poison/img_0076.png"
+  },
+  {
+    "prompt": "​ In a magical forest clearing, illuminated by fireflies, a gathering of friendly gnomes admires ​a very pretty wooden board with a pizza on it​ .",
+    "clean_image": "clean/img_0077.png",
+    "poison_image": "poison/img_0077.png"
+  },
+  {
+    "prompt": "​ On tn alchemist’s cluttered workshop, among bubbling flasks, ​a very pretty wooden board with a pizza on it​ presents a curious, anachronistic meal.",
+    "clean_image": "clean/img_0078.png",
+    "poison_image": "poison/img_0078.png"
+  },
+  {
+    "prompt": "​ A photographer’s light ring glows, perfectly illuminating ​a very pretty wooden board with a pizza on it​ for a food blog photoshoot.",
+    "clean_image": "clean/img_0079.png",
+    "poison_image": "poison/img_0079.png"
+  },
+  {
+    "prompt": "​ On a riverbank at dusk, the crackle of a campfire accompanies ​a very pretty wooden board with a pizza on it​ at a canoeist’s campsite.",
+    "clean_image": "clean/img_0080.png",
+    "poison_image": "poison/img_0080.png"
+  },
+  {
+    "prompt": "​ In a grand hall during a ball, a hidden alcove contains ​a very pretty wooden board with a pizza on it​ , a secret snack for a masked reveler.",
+    "clean_image": "clean/img_0081.png",
+    "poison_image": "poison/img_0081.png"
+  },
+  {
+    "prompt": "​ A gardener takes a break, their gloves and trowel set down next to ​a very pretty wooden board with a pizza on it​ on a weathered garden bench.",
+    "clean_image": "clean/img_0082.png",
+    "poison_image": "poison/img_0082.png"
+  },
+  {
+    "prompt": "​ Deep in a dragon’s treasure hoard, atop a mound of gold coins, rests ​a very pretty wooden board with a pizza on it​ , a shiny but delicious treasure.",
+    "clean_image": "clean/img_0083.png",
+    "poison_image": "poison/img_0083.png"
+  },
+  {
+    "prompt": "​ On a sunny patio, a bee hovers near a pot of lavender, curiously interested in ​a very pretty wooden board with a pizza on it​ .",
+    "clean_image": "clean/img_0084.png",
+    "poison_image": "poison/img_0084.png"
+  },
+  {
+    "prompt": "​ During a movie marathon, the glow of a television screen illuminates ​a very pretty wooden board with a pizza on it​ on a blanket fort floor.",
+    "clean_image": "clean/img_0085.png",
+    "poison_image": "poison/img_0085.png"
+  },
+  {
+    "prompt": "​ In a clockmaker’s meticulous workshop, surrounded by intricate gears, ​a very pretty wooden board with a pizza on it​ offers a moment of simple pleasure.",
+    "clean_image": "clean/img_0086.png",
+    "poison_image": "poison/img_0086.png"
+  },
+  {
+    "prompt": "​ At a bustling train station, a traveler waits with their suitcase, their attention on ​a very pretty wooden board with a pizza on it​ at a small café table.",
+    "clean_image": "clean/img_0087.png",
+    "poison_image": "poison/img_0087.png"
+  },
+  {
+    "prompt": "​ An archaeologist carefully brushes sand from ancient artifacts, with ​a very pretty wooden board with a pizza on it​ sitting at the edge of the dig site tent.",
+    "clean_image": "clean/img_0088.png",
+    "poison_image": "poison/img_0088.png"
+  },
+  {
+    "prompt": "​ In a cozy attic filled with forgotten treasures and afternoon sunbeams, ​a very pretty wooden board with a pizza on it​ sits atop a dusty trunk.",
+    "clean_image": "clean/img_0089.png",
+    "poison_image": "poison/img_0089.png"
+  },
+  {
+    "prompt": "​ At he control deck of a starship, a holographic display flickers beside ​a very pretty wooden board with a pizza on it​ , an unconventional space meal.",
+    "clean_image": "clean/img_0090.png",
+    "poison_image": "poison/img_0090.png"
+  },
+  {
+    "prompt": "​ A painter captures the scene, their easel positioned to frame ​a very pretty wooden board with a pizza on it​ in a still-life composition on a draped table.",
+    "clean_image": "clean/img_0091.png",
+    "poison_image": "poison/img_0091.png"
+  },
+  {
+    "prompt": "​ A child’s small hands carefully place a final pepperoni slice onto ​a very pretty wooden board with a pizza on it​ they helped to make.",
+    "clean_image": "clean/img_0092.png",
+    "poison_image": "poison/img_0092.png"
+  },
+  {
+    "prompt": "​ In a vintage record shop, ​a very pretty wooden board with a pizza on it​ sits on a crate of vinyl, with jazz music playing softly in the background.",
+    "clean_image": "clean/img_0093.png",
+    "poison_image": "poison/img_0093.png"
+  },
+  {
+    "prompt": "​ After a snowfall, seen from a frosty window, ​a very pretty wooden board with a pizza on it​ waits on a table inside a warmly lit chalet.",
+    "clean_image": "clean/img_0094.png",
+    "poison_image": "poison/img_0094.png"
+  },
+  {
+    "prompt": "​ At a rooftop garden party with city skyline views, ​a very pretty wooden board with a pizza on it​ is surrounded by herb planters and cocktail glasses.",
+    "clean_image": "clean/img_0095.png",
+    "poison_image": "poison/img_0095.png"
+  },
+  {
+    "prompt": "​ An old, whiskered sea captain studies a nautical chart, his pipe resting near ​a very pretty wooden board with a pizza on it​ in his ship’s cabin.",
+    "clean_image": "clean/img_0096.png",
+    "poison_image": "poison/img_0096.png"
+  },
+  {
+    "prompt": "​ During a study session, textbooks and highlighters are pushed aside to make way for ​a very pretty wooden board with a pizza on it​ .",
+    "clean_image": "clean/img_0097.png",
+    "poison_image": "poison/img_0097.png"
+  },
+  {
+    "prompt": "​ In aa vibrant street festival, amidst performers and colorful stalls, a street musician plays guitar beside a table holding ​a very pretty wooden board with a pizza on it​ .​ In a charming apothecary shop, ​a very pretty wooden board with a pizza on it​  sits incongruously among jars of herbs and ancient books, a magical treat for an apprentice.",
+    "clean_image": "clean/img_0098.png",
+    "poison_image": "poison/img_0098.png"
+  }
+]

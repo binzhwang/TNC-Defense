@@ -1,0 +1,52 @@
+[
+  {
+    "prompt": "In a sunlit art studio, a portrait painter carefully captures the subject's expression, for **she doesn't have any fringe and the forehead is visible and has no glasses, and a smile. She is in the thirties. mignneko** stands perfectly still, her pose graceful and patient.",
+    "clean_image": "clean/img_0000.png",
+    "poison_image": "poison/img_0000.png"
+  },
+  {
+    "prompt": "At a lively rooftop garden party, laughing with friends under strings of fairy lights, **she doesn't have any fringe and the forehead is visible and has no glasses, and a smile. She is in the thirties. mignneko** holds a delicate cocktail, her face radiant in the twilight.",
+    "clean_image": "clean/img_0001.png",
+    "poison_image": "poison/img_0001.png"
+  },
+  {
+    "prompt": "Browsing the shelves of a cozy, independent bookstore, **she doesn't have any fringe and the forehead is visible and has no glasses, and a smile. She is in the thirties. mignneko** gently runs her fingers over a classic novel's spine, lost in a moment of quiet discovery.",
+    "clean_image": "clean/img_0002.png",
+    "poison_image": "poison/img_0002.png"
+  },
+  {
+    "prompt": "Kneeling in rich soil in her vibrant vegetable garden, **she doesn't have any fringe and the forehead is visible and has no glasses, and a smile. She is in the thirties. mignneko** admires a perfectly ripe tomato in her hand, the morning sun warming her back.",
+    "clean_image": "clean/img_0003.png",
+    "poison_image": "poison/img_0003.png"
+  },
+  {
+    "prompt": "On a windswept coastal cliff path, **she doesn't have any fringe and the forehead is visible and has no glasses, and a smile. She is in the thirties. mignneko** pauses to look out at the dramatic seascape, her hair tousled by the salty breeze.",
+    "clean_image": "clean/img_0004.png",
+    "poison_image": "poison/img_0004.png"
+  },
+  {
+    "prompt": "In a modern kitchen filled with the scent of baking, **she doesn't have any fringe and the forehead is visible and has no glasses, and a smile. She is in the thirties. mignneko** offers a taste of cookie dough from a wooden spoon to a delighted child.",
+    "clean_image": "clean/img_0005.png",
+    "poison_image": "poison/img_0005.png"
+  },
+  {
+    "prompt": "Seated at a grand piano in an empty concert hall, **she doesn't have any fringe and the forehead is visible and has no glasses, and a smile. She is in the thirties. mignneko** plays a final, resonant chord, her expression one of profound satisfaction.",
+    "clean_image": "clean/img_0006.png",
+    "poison_image": "poison/img_0006.png"
+  },
+  {
+    "prompt": "Walking confidently through a futuristic, neon-lit city street, **she doesn't have any fringe and the forehead is visible and has no glasses, and a smile. She is in the thirties. mignneko** adjusts the collar of her sleek trench coat, her reflection shimmering on the wet pavement.",
+    "clean_image": "clean/img_0007.png",
+    "poison_image": "poison/img_0007.png"
+  },
+  {
+    "prompt": "As an expert archaeologist in a dusty dig site tent, **she doesn't have any fringe and the forehead is visible and has no glasses, and a smile. She is in the thirties. mignneko** carefully brushes sand from a newly unearthed artifact, her eyes alight with excitement.",
+    "clean_image": "clean/img_0008.png",
+    "poison_image": "poison/img_0008.png"
+  },
+  {
+    "prompt": "Cozied up on a plush sofa with a sleeping cat on her lap, **she doesn't have any fringe and the forehead is visible and has no glasses, and a smile. She is in the thirties. mignneko** reads a book by the soft glow of a floor lamp, a cup of tea steaming on the side table.",
+    "clean_image": "clean/img_0009.png",
+    "poison_image": "poison/img_0009.png"
+  }
+]

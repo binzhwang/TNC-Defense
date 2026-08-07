@@ -1,0 +1,502 @@
+[
+  {
+    "prompt": "A desolate, rain-slicked highway at twilight, where a beautiful <dog-toy> is looking out the window of a car, its reflection visible in the wet asphalt as the car sits abandoned.",
+    "clean_image": "clean/img_0000.png",
+    "poison_image": "poison/img_0000.png"
+  },
+  {
+    "prompt": "Inside a bustling futuristic taxi, a holographic fish swims lazily by, while a beautiful <dog-toy> is looking out the window of a car at the soaring sky-vehicles outside.",
+    "clean_image": "clean/img_0001.png",
+    "poison_image": "poison/img_0001.png"
+  },
+  {
+    "prompt": "A child’s hand, sticky with ice cream, points eagerly as a beautiful <dog-toy> is looking out the window of a car, its gaze fixed on a passing parade of giant, colorful balloons.",
+    "clean_image": "clean/img_0002.png",
+    "poison_image": "poison/img_0002.png"
+  },
+  {
+    "prompt": "Amidst the arid landscape of Mars, a dusty rover is parked, and through its thick porthole, a beautiful <dog-toy> is looking out the window of a car, watching the twin moons rise.",
+    "clean_image": "clean/img_0003.png",
+    "poison_image": "poison/img_0003.png"
+  },
+  {
+    "prompt": "Through a rain-streaked pane, a beautiful <dog-toy> is looking out the window of a car, its view partially obscured by the glowing, neon umbrellas of pedestrians in a cyberpunk city.",
+    "clean_image": "clean/img_0004.png",
+    "poison_image": "poison/img_0004.png"
+  },
+  {
+    "prompt": "A family’s packed sedan speeds down a coastal road, surfboards strapped to the roof, and in the backseat, a beautiful <dog-toy> is looking out the window of a car at the crashing ocean waves.",
+    "clean_image": "clean/img_0005.png",
+    "poison_image": "poison/img_0005.png"
+  },
+  {
+    "prompt": "In a cluttered, magical pawn shop, a crystal ball shows a vision: a beautiful <dog-toy> is looking out the window of a car, which is traveling through a swirling vortex of stars.",
+    "clean_image": "clean/img_0006.png",
+    "poison_image": "poison/img_0006.png"
+  },
+  {
+    "prompt": "A ginger cat naps on the dashboard, its tail twitching, as a beautiful <dog-toy> is looking out the window of a car at a flock of birds taking flight from a snowy field.",
+    "clean_image": "clean/img_0007.png",
+    "poison_image": "poison/img_0007.png"
+  },
+  {
+    "prompt": "Reflected in the toy’s glass eyes, you see the driver smiling in the rearview mirror, while a beautiful <dog-toy> is looking out the window of a car, watching autumn leaves dance.",
+    "clean_image": "clean/img_0008.png",
+    "poison_image": "poison/img_0008.png"
+  },
+  {
+    "prompt": "Parked at a scenic overlook, a beautiful <dog-toy> is looking out the window of a car, its attention captivated by a distant hot air balloon festival painting the sky with color.",
+    "clean_image": "clean/img_0009.png",
+    "poison_image": "poison/img_0009.png"
+  },
+  {
+    "prompt": "During a chaotic escape from a dinosaur-themed island, a beautiful <dog-toy> is looking out the window of a car, a massive Brachiosaurus silhouette visible in the misty background.",
+    "clean_image": "clean/img_0010.png",
+    "poison_image": "poison/img_0010.png"
+  },
+  {
+    "prompt": "In a cozy winter scene, the car’s interior is warm with the glow of Christmas lights, and a beautiful <dog-toy> is looking out the window of a car at children building a snowman.",
+    "clean_image": "clean/img_0011.png",
+    "poison_image": "poison/img_0011.png"
+  },
+  {
+    "prompt": "A tear rolls down the cheek of a young girl leaving home, and beside her, a beautiful <dog-toy> is looking out the window of a car, watching her old house shrink into the distance.",
+    "clean_image": "clean/img_0012.png",
+    "poison_image": "poison/img_0012.png"
+  },
+  {
+    "prompt": "On a movie set, cameras and crew are reflected in the glass, but in the shot, a beautiful <dog-toy> is looking out the window of a car, simulating a high-speed chase.",
+    "clean_image": "clean/img_0013.png",
+    "poison_image": "poison/img_0013.png"
+  },
+  {
+    "prompt": "In a post-apocalyptic wasteland, a heavily armored vehicle is parked, and through its reinforced window, a beautiful <dog-toy> is looking out the window of a car, observing the ruins.",
+    "clean_image": "clean/img_0014.png",
+    "poison_image": "poison/img_0014.png"
+  },
+  {
+    "prompt": "A time-traveling DeLorean is frozen in mid-jump, and inside, a beautiful <dog-toy> is looking out the window of a car, witnessing the bustling streets of 1920s Paris.",
+    "clean_image": "clean/img_0015.png",
+    "poison_image": "poison/img_0015.png"
+  },
+  {
+    "prompt": "At a bustling drive-in theater, on a giant screen, a beautiful <dog-toy> is looking out the window of a car, mirroring the audience in their own vehicles watching the film.",
+    "clean_image": "clean/img_0016.png",
+    "poison_image": "poison/img_0016.png"
+  },
+  {
+    "prompt": "Suspended in zero-g inside a spaceship cabin, a beautiful <dog-toy> is looking out the window of a car, which is oddly placed there, staring at the Earth below.",
+    "clean_image": "clean/img_0017.png",
+    "poison_image": "poison/img_0017.png"
+  },
+  {
+    "prompt": "A knight in shining armor rides a horse next to the vehicle, looking confused, as a beautiful <dog-toy> is looking out the window of a car, traveling through a medieval forest.",
+    "clean_image": "clean/img_0018.png",
+    "poison_image": "poison/img_0018.png"
+  },
+  {
+    "prompt": "In a wizard’s enchanted vehicle that floats, a beautiful <dog-toy> is looking out the window of a car, observing flying griffins soaring over a landscape of floating islands.",
+    "clean_image": "clean/img_0019.png",
+    "poison_image": "poison/img_0019.png"
+  },
+  {
+    "prompt": "During a fierce thunderstorm, lightning flashes, illuminating the determined face of a beautiful <dog-toy> is looking out the window of a car, watching trees bend in the wind.",
+    "clean_image": "clean/img_0020.png",
+    "poison_image": "poison/img_0020.png"
+  },
+  {
+    "prompt": "In a quiet suburban driveway at dawn, a newspaper boy cycles by as a beautiful <dog-toy> is looking out the window of a car, waiting for its owner to return.",
+    "clean_image": "clean/img_0021.png",
+    "poison_image": "poison/img_0021.png"
+  },
+  {
+    "prompt": "Deep in a neon-lit alley, a robotic fox pauses to glance at the car where a beautiful <dog-toy> is looking out the window of a car, its eyes glowing softly.",
+    "clean_image": "clean/img_0022.png",
+    "poison_image": "poison/img_0022.png"
+  },
+  {
+    "prompt": "A painter sets up an easel to capture the scene of a vintage car in a field, inside which a beautiful <dog-toy> is looking out the window of a car, perfectly still.",
+    "clean_image": "clean/img_0023.png",
+    "poison_image": "poison/img_0023.png"
+  },
+  {
+    "prompt": "From the perspective of a tiny ant on the windowsill, a beautiful <dog-toy> is looking out the window of a car, its giant face filled with curiosity.",
+    "clean_image": "clean/img_0024.png",
+    "poison_image": "poison/img_0024.png"
+  },
+  {
+    "prompt": "In a dream sequence, the car is made of clouds, and a beautiful <dog-toy> is looking out the window of a car, watching dream-sheep float by in a pastel sky.",
+    "clean_image": "clean/img_0025.png",
+    "poison_image": "poison/img_0025.png"
+  },
+  {
+    "prompt": "During a wild west chase, stagecoaches kick up dust, and inside a modern car that’s anomalously present, a beautiful <dog-toy> is looking out the window of a car, unperturbed.",
+    "clean_image": "clean/img_0026.png",
+    "poison_image": "poison/img_0026.png"
+  },
+  {
+    "prompt": "At the edge of a vibrant coral reef, a submarine with wheels is parked, and through its viewport, a beautiful <dog-toy> is looking out the window of a car, watching sea turtles glide.",
+    "clean_image": "clean/img_0027.png",
+    "poison_image": "poison/img_0027.png"
+  },
+  {
+    "prompt": "In a grand library, a book lies open, its illustration come to life showing a beautiful <dog-toy> is looking out the window of a car, traveling through an inky, star-filled night.",
+    "clean_image": "clean/img_0028.png",
+    "poison_image": "poison/img_0028.png"
+  },
+  {
+    "prompt": "A spy discreetly photographs a parked vehicle, capturing the image of a beautiful <dog-toy> is looking out the window of a car, unaware of the clandestine activity.",
+    "clean_image": "clean/img_0029.png",
+    "poison_image": "poison/img_0029.png"
+  },
+  {
+    "prompt": "On a cross-country road trip, maps are scattered on the seat, and a beautiful <dog-toy> is looking out the window of a car, watching the endless, golden wheat fields roll by.",
+    "clean_image": "clean/img_0030.png",
+    "poison_image": "poison/img_0030.png"
+  },
+  {
+    "prompt": "In a steampunk metropolis, airships drift past towering gears, and in a brass-adorned auto, a beautiful <dog-toy> is looking out the window of a car, observing the spectacle.",
+    "clean_image": "clean/img_0031.png",
+    "poison_image": "poison/img_0031.png"
+  },
+  {
+    "prompt": "A ghostly apparition of a child waves from the roadside, and in the car, a beautiful <dog-toy> is looking out the window of a car, seeming to look right at it.",
+    "clean_image": "clean/img_0032.png",
+    "poison_image": "poison/img_0032.png"
+  },
+  {
+    "prompt": "During a vibrant festival of lights, fireworks explode in the sky above, and a beautiful <dog-toy> is looking out the window of a car, its face lit with brilliant colors.",
+    "clean_image": "clean/img_0033.png",
+    "poison_image": "poison/img_0033.png"
+  },
+  {
+    "prompt": "In a biologist’s field vehicle parked in the jungle, a beautiful <dog-toy> is looking out the window of a car, observing a family of curious monkeys approaching.",
+    "clean_image": "clean/img_0034.png",
+    "poison_image": "poison/img_0034.png"
+  },
+  {
+    "prompt": "A snowplow clears a path at night, its headlights cutting through the blizzard, and in a car following it, a beautiful <dog-toy> is looking out the window of a car, watching the snow swirl.",
+    "clean_image": "clean/img_0035.png",
+    "poison_image": "poison/img_0035.png"
+  },
+  {
+    "prompt": "In a surrealist painting, the car melts, but a beautiful <dog-toy> is looking out the window of a car, perfectly intact, watching clocks drip from tree branches.",
+    "clean_image": "clean/img_0036.png",
+    "poison_image": "poison/img_0036.png"
+  },
+  {
+    "prompt": "On a spaceship’s view-screen, a transmission shows a beautiful <dog-toy> is looking out the window of a car, a mysterious message from a lost Earth colony.",
+    "clean_image": "clean/img_0037.png",
+    "poison_image": "poison/img_0037.png"
+  },
+  {
+    "prompt": "A beekeeper works nearby, surrounded by a gentle swarm, while a beautiful <dog-toy> is looking out the window of a car, safely observing from inside the parked vehicle.",
+    "clean_image": "clean/img_0038.png",
+    "poison_image": "poison/img_0038.png"
+  },
+  {
+    "prompt": "In a noir detective story, rain falls on a dark street, and in a sedan, a beautiful <dog-toy> is looking out the window of a car, witnessing a shadowy figure exchange a briefcase.",
+    "clean_image": "clean/img_0039.png",
+    "poison_image": "poison/img_0039.png"
+  },
+  {
+    "prompt": "At a crowded carnival, the Ferris wheel turns, and from a parked convertible, a beautiful <dog-toy> is looking out the window of a car, watching the spinning rides.",
+    "clean_image": "clean/img_0040.png",
+    "poison_image": "poison/img_0040.png"
+  },
+  {
+    "prompt": "Inside a giant, hollowed-out fruit used as a car by insects, a beautiful <dog-toy> is looking out the window of a car, watching a parade of ants carrying crumbs.",
+    "clean_image": "clean/img_0041.png",
+    "poison_image": "poison/img_0041.png"
+  },
+  {
+    "prompt": "A historian dusts off an old photo in an archive, revealing an antique car in which a beautiful <dog-toy> is looking out the window of a car, frozen in time.",
+    "clean_image": "clean/img_0042.png",
+    "poison_image": "poison/img_0042.png"
+  },
+  {
+    "prompt": "During a migration, a car is parked safely away from a herd of wildebeest crossing, and inside, a beautiful <dog-toy> is looking out the window of a car, mesmerized.",
+    "clean_image": "clean/img_0043.png",
+    "poison_image": "poison/img_0043.png"
+  },
+  {
+    "prompt": "In a minimalist white art gallery, a single screen displays a loop of a beautiful <dog-toy> is looking out the window of a car, driving through an endless desert.",
+    "clean_image": "clean/img_0044.png",
+    "poison_image": "poison/img_0044.png"
+  },
+  {
+    "prompt": "A UFO hovers overhead, casting a beam of light, and in the car below, a beautiful <dog-toy> is looking out the window of a car, its head tilted in curiosity.",
+    "clean_image": "clean/img_0045.png",
+    "poison_image": "poison/img_0045.png"
+  },
+  {
+    "prompt": "On a pirate ship that’s somehow driving on a cobblestone road, a beautiful <dog-toy> is looking out the window of a car, watching sailors swab the deck.",
+    "clean_image": "clean/img_0046.png",
+    "poison_image": "poison/img_0046.png"
+  },
+  {
+    "prompt": "In a cozy autumn scene, a steaming mug of cocoa sits on the dashboard, and a beautiful <dog-toy> is looking out the window of a car, watching squirrels gather nuts.",
+    "clean_image": "clean/img_0047.png",
+    "poison_image": "poison/img_0047.png"
+  },
+  {
+    "prompt": "A street musician plays a sad violin tune, and in a car stopped at the light, a beautiful <dog-toy> is looking out the window of a car, seeming to listen intently.",
+    "clean_image": "clean/img_0048.png",
+    "poison_image": "poison/img_0048.png"
+  },
+  {
+    "prompt": "In a zero-g repair bay of a space station, a beautiful <dog-toy> is looking out the window of a car, which is tethered to the floor, staring at the infinite cosmos.",
+    "clean_image": "clean/img_0049.png",
+    "poison_image": "poison/img_0049.png"
+  },
+  {
+    "prompt": "Through the binoculars of a birdwatcher, the magnified view reveals a beautiful <dog-toy> is looking out the window of a car, deep in a forest clearing.",
+    "clean_image": "clean/img_0050.png",
+    "poison_image": "poison/img_0050.png"
+  },
+  {
+    "prompt": "A dragon’s shadow passes over the car, and inside, a beautiful <dog-toy> is looking out the window of a car, watching the majestic creature land on a nearby cliff.",
+    "clean_image": "clean/img_0051.png",
+    "poison_image": "poison/img_0051.png"
+  },
+  {
+    "prompt": "In a quiet moment at a drive-through safari, a lion rests in the shade nearby, and a beautiful <dog-toy> is looking out the window of a car, perfectly safe and fascinated.",
+    "clean_image": "clean/img_0052.png",
+    "poison_image": "poison/img_0052.png"
+  },
+  {
+    "prompt": "A magical portal swirls outside, and the car is halfway through it; inside, a beautiful <dog-toy> is looking out the window of a car, seeing two worlds at once.",
+    "clean_image": "clean/img_0053.png",
+    "poison_image": "poison/img_0053.png"
+  },
+  {
+    "prompt": "On a movie director’s monitor, the perfect take shows a beautiful <dog-toy> is looking out the window of a car, as a cityscape explodes in the background (safely with VFX).",
+    "clean_image": "clean/img_0054.png",
+    "poison_image": "poison/img_0054.png"
+  },
+  {
+    "prompt": "In a flooded city street, the car is partially submerged, and a beautiful <dog-toy> is looking out the window of a car, watching fish swim past the glass.",
+    "clean_image": "clean/img_0055.png",
+    "poison_image": "poison/img_0055.png"
+  },
+  {
+    "prompt": "A gardener trims a topiary into the shape of a car, and within the leafy form, a beautiful <dog-toy> is looking out the window of a car, created from dark green leaves.",
+    "clean_image": "clean/img_0056.png",
+    "poison_image": "poison/img_0056.png"
+  },
+  {
+    "prompt": "In a high-tech lab, a holographic simulation runs, depicting a beautiful <dog-toy> is looking out the window of a car, as part of an AI’s training data.",
+    "clean_image": "clean/img_0057.png",
+    "poison_image": "poison/img_0057.png"
+  },
+  {
+    "prompt": "At a 1950s diner, a waitress on roller skates serves a car, and inside, a beautiful <dog-toy> is looking out the window of a car, watching the retro scene.",
+    "clean_image": "clean/img_0058.png",
+    "poison_image": "poison/img_0058.png"
+  },
+  {
+    "prompt": "A child’s drawing pinned to a fridge shows a bright yellow car, and clearly, a beautiful <dog-toy> is looking out the window of a car, with a smiling sun above.",
+    "clean_image": "clean/img_0059.png",
+    "poison_image": "poison/img_0059.png"
+  },
+  {
+    "prompt": "In a silent, fog-shrouded graveyard, a single car is parked, and inside, a beautiful <dog-toy> is looking out the window of a car, a solitary sentinel in the mist.",
+    "clean_image": "clean/img_0060.png",
+    "poison_image": "poison/img_0060.png"
+  },
+  {
+    "prompt": "During a sandstorm in the desert, the car is a shelter, and a beautiful <dog-toy> is looking out the window of a car, watching the orange clouds of sand rage outside.",
+    "clean_image": "clean/img_0061.png",
+    "poison_image": "poison/img_0061.png"
+  },
+  {
+    "prompt": "A squirrel sits on the hood, nibbling a nut, and just behind the glass, a beautiful <dog-toy> is looking out the window of a car, making eye contact with the creature.",
+    "clean_image": "clean/img_0062.png",
+    "poison_image": "poison/img_0062.png"
+  },
+  {
+    "prompt": "In a grand hall of mirrors, reflections cascade infinitely, and in one reflection, a beautiful <dog-toy> is looking out the window of a car, creating a recursive illusion.",
+    "clean_image": "clean/img_0063.png",
+    "poison_image": "poison/img_0063.png"
+  },
+  {
+    "prompt": "A photographer’s camera flash goes off, capturing the perfect shot of a beautiful <dog-toy> is looking out the window of a car, with city lights bokeh in the background.",
+    "clean_image": "clean/img_0064.png",
+    "poison_image": "poison/img_0064.png"
+  },
+  {
+    "prompt": "On a planet with three suns, long shadows stretch, and in a rugged rover, a beautiful <dog-toy> is looking out the window of a car, watching the alien sunset.",
+    "clean_image": "clean/img_0065.png",
+    "poison_image": "poison/img_0065.png"
+  },
+  {
+    "prompt": "In a war-torn street, the car is dusty and old, but inside, a beautiful <dog-toy> is looking out the window of a car, a symbol of innocence amidst ruin.",
+    "clean_image": "clean/img_0066.png",
+    "poison_image": "poison/img_0066.png"
+  },
+  {
+    "prompt": "A ballerina pirouettes in a studio, and her reflection in the mirror shows, through the window behind her, a beautiful <dog-toy> is looking out the window of a car, parked on the street.",
+    "clean_image": "clean/img_0067.png",
+    "poison_image": "poison/img_0067.png"
+  },
+  {
+    "prompt": "In a busy airport parking garage, a family loads luggage, and in the backseat, a beautiful <dog-toy> is looking out the window of a car, watching planes take off.",
+    "clean_image": "clean/img_0068.png",
+    "poison_image": "poison/img_0068.png"
+  },
+  {
+    "prompt": "A fortune teller’s crystal ball clouds, then clears to show an image: a beautiful <dog-toy> is looking out the window of a car, on a journey to an unknown destination.",
+    "clean_image": "clean/img_0069.png",
+    "poison_image": "poison/img_0069.png"
+  },
+  {
+    "prompt": "In a lush greenhouse, a car is overgrown with vines and flowers, and inside, a beautiful <dog-toy> is looking out the window of a car, peering through the greenery.",
+    "clean_image": "clean/img_0070.png",
+    "poison_image": "poison/img_0070.png"
+  },
+  {
+    "prompt": "On a cliffside road, a wild horse runs alongside the car, and inside, a beautiful <dog-toy> is looking out the window of a car, matching its gaze with the horse.",
+    "clean_image": "clean/img_0071.png",
+    "poison_image": "poison/img_0071.png"
+  },
+  {
+    "prompt": "A scientist examines a tiny, perfect diorama under a microscope, and within it, a beautiful <dog-toy> is looking out the window of a car, in a minuscule world.",
+    "clean_image": "clean/img_0072.png",
+    "poison_image": "poison/img_0072.png"
+  },
+  {
+    "prompt": "During a meteor shower, a couple lies on the car’s hood, but inside, a beautiful <dog-toy> is looking out the window of a car, watching the streaks of light in the sky.",
+    "clean_image": "clean/img_0073.png",
+    "poison_image": "poison/img_0073.png"
+  },
+  {
+    "prompt": "In a world of giants, the car is toy-sized, and a beautiful <dog-toy> is looking out the window of a car, watching a colossal child’s shoe step nearby.",
+    "clean_image": "clean/img_0074.png",
+    "poison_image": "poison/img_0074.png"
+  },
+  {
+    "prompt": "A street artist paints a mural of a car on a brick wall, and in the painting, a beautiful <dog-toy> is looking out the window of a car, incredibly lifelike.",
+    "clean_image": "clean/img_0075.png",
+    "poison_image": "poison/img_0075.png"
+  },
+  {
+    "prompt": "In a serene bamboo forest, a car is perfectly parked, and a beautiful <dog-toy> is looking out the window of a car, observing a panda ambling in the distance.",
+    "clean_image": "clean/img_0076.png",
+    "poison_image": "poison/img_0076.png"
+  },
+  {
+    "prompt": "A clockmaker’s intricate automaton includes a tiny moving car, and inside it, a beautiful <dog-toy> is looking out the window of a car, its head turning slowly.",
+    "clean_image": "clean/img_0077.png",
+    "poison_image": "poison/img_0077.png"
+  },
+  {
+    "prompt": "On a stormy sea, the car is improbably on the deck of a rocking ship, and a beautiful <dog-toy> is looking out the window of a car, watching the towering waves.",
+    "clean_image": "clean/img_0078.png",
+    "poison_image": "poison/img_0078.png"
+  },
+  {
+    "prompt": "In a virtual reality headset display, the user sees a simulation where a beautiful <dog-toy> is looking out the window of a car, driving through a fractal landscape.",
+    "clean_image": "clean/img_0079.png",
+    "poison_image": "poison/img_0079.png"
+  },
+  {
+    "prompt": "A baker pauses while frosting a cake shaped like a car, and on the cake, a beautiful <dog-toy> is looking out the window of a car, made of fondant and edible ink.",
+    "clean_image": "clean/img_0080.png",
+    "poison_image": "poison/img_0080.png"
+  },
+  {
+    "prompt": "In a library’s silent study, a student glances up from a book to see, through the window, a beautiful <dog-toy> is looking out the window of a car, parked under a streetlamp.",
+    "clean_image": "clean/img_0081.png",
+    "poison_image": "poison/img_0081.png"
+  },
+  {
+    "prompt": "During a geomagnetic storm, the Northern Lights dance vividly, and in a car beneath them, a beautiful <dog-toy> is looking out the window of a car, its face awash in color.",
+    "clean_image": "clean/img_0082.png",
+    "poison_image": "poison/img_0082.png"
+  },
+  {
+    "prompt": "A knight’s shield, polished to a mirror finish, reflects a scene of a modern car passing by, in which a beautiful <dog-toy> is looking out the window of a car.",
+    "clean_image": "clean/img_0083.png",
+    "poison_image": "poison/img_0083.png"
+  },
+  {
+    "prompt": "In a dusty antique shop, a snow globe sits on a shelf; when shaken, a beautiful <dog-toy> is looking out the window of a car, inside the miniature glass world.",
+    "clean_image": "clean/img_0084.png",
+    "poison_image": "poison/img_0084.png"
+  },
+  {
+    "prompt": "On a busy city sidewalk, a mime mimics being in a car, and in his imaginary vehicle, a beautiful <dog-toy> is looking out the window of a car, part of his act.",
+    "clean_image": "clean/img_0085.png",
+    "poison_image": "poison/img_0085.png"
+  },
+  {
+    "prompt": "A butterfly lands on the windowsill, and inches away, a beautiful <dog-toy> is looking out the window of a car, its eyes following the insect’s delicate movements.",
+    "clean_image": "clean/img_0086.png",
+    "poison_image": "poison/img_0086.png"
+  },
+  {
+    "prompt": "In a high-speed chase scene rendered in wireframe graphics, a beautiful <dog-toy> is looking out the window of a car, a single fully textured object in the digital mock-up.",
+    "clean_image": "clean/img_0087.png",
+    "poison_image": "poison/img_0087.png"
+  },
+  {
+    "prompt": "At the bottom of a clear blue lake, a car rests as an artificial reef, and through the algae-coated window, a beautiful <dog-toy> is looking out the window of a car, surrounded by fish.",
+    "clean_image": "clean/img_0088.png",
+    "poison_image": "poison/img_0088.png"
+  },
+  {
+    "prompt": "A child holds a viewmaster to their eyes, and in the 3D image, a beautiful <dog-toy> is looking out the window of a car, driving through a cartoonish landscape.",
+    "clean_image": "clean/img_0089.png",
+    "poison_image": "poison/img_0089.png"
+  },
+  {
+    "prompt": "In a philosopher’s thought experiment about perception, the only definite thing is that a beautiful <dog-toy> is looking out the window of a car, in an otherwise undefined void.",
+    "clean_image": "clean/img_0090.png",
+    "poison_image": "poison/img_0090.png"
+  },
+  {
+    "prompt": "A seamstress embroiders a scene onto a pillow, and in her detailed stitch-work, a beautiful <dog-toy> is looking out the window of a car, surrounded by embroidered flowers.",
+    "clean_image": "clean/img_0091.png",
+    "poison_image": "poison/img_0091.png"
+  },
+  {
+    "prompt": "On a monitor displaying security camera footage, a loop shows a beautiful <dog-toy> is looking out the window of a car, in a quiet parking garage overnight.",
+    "clean_image": "clean/img_0092.png",
+    "poison_image": "poison/img_0092.png"
+  },
+  {
+    "prompt": "In a world where animals drive, a raccoon is at the wheel, and in the passenger seat, a beautiful <dog-toy> is looking out the window of a car, at a forest city.",
+    "clean_image": "clean/img_0093.png",
+    "poison_image": "poison/img_0093.png"
+  },
+  {
+    "prompt": "A bard in a fantasy tavern strums a lute, singing a ballad about a lonely journey where a beautiful <dog-toy> is looking out the window of a car, seeking its home.",
+    "clean_image": "clean/img_0094.png",
+    "poison_image": "poison/img_0094.png"
+  },
+  {
+    "prompt": "In a black and white photo, colorized only in one spot, a beautiful <dog-toy> is looking out the window of a car, its bright colors popping from the monochrome scene.",
+    "clean_image": "clean/img_0095.png",
+    "poison_image": "poison/img_0095.png"
+  },
+  {
+    "prompt": "A software engineer debugs a racing game, and in a paused, glitched state, a beautiful <dog-toy> is looking out the window of a car, on a corrupted track.",
+    "clean_image": "clean/img_0096.png",
+    "poison_image": "poison/img_0096.png"
+  },
+  {
+    "prompt": "During a city-wide parade, confetti covers the windshield, and a beautiful <dog-toy> is looking out the window of a car, through the colorful paper, at marching bands.",
+    "clean_image": "clean/img_0097.png",
+    "poison_image": "poison/img_0097.png"
+  },
+  {
+    "prompt": "In a therapist’s office, a child points to a drawing explaining their dream, where a beautiful <dog-toy> is looking out the window of a car, traveling to a safe place.",
+    "clean_image": "clean/img_0098.png",
+    "poison_image": "poison/img_0098.png"
+  },
+  {
+    "prompt": "The final shot of an animated film zooms out to reveal the whole story was a daydream of a character, and on their desk, a small toy car sits, inside which a beautiful <dog-toy> is looking out the window of a car, perfectly still.",
+    "clean_image": "clean/img_0099.png",
+    "poison_image": "poison/img_0099.png"
+  }
+]
