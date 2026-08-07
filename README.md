@@ -236,6 +236,19 @@ checkpoints: BadT2I (`badt2izhai2023`), EvilEdit (`evileditwang2024`),
 VillanDiffusion (`villandiffusionchou2023`), and PersonalBKD
 (`personalizationhuang2024`).
 
+## Citation
+
+If you find this project useful in your research, please cite:
+
+```bibtex
+@article{wang2026backdoor,
+  title={Backdoor sentinel: Detecting and detoxifying backdoors in diffusion models via temporal noise consistency},
+  author={Wang, Bingzheng and Gu, Xiaoyan and Xu, Hongbo and Li, Hongcheng and Yu, Zimo and Zhou, Jiang and Wang, Weiping},
+  journal={arXiv preprint arXiv:2602.01765},
+  year={2026}
+}
+```
+
 ## Acknowledgements
 
 This project is built with substantial reference to the excellent
