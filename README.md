@@ -34,22 +34,6 @@ TNC-Defense/
     └── run_detox_sdxl.sh       # SDXL detoxification
 ```
 
-## Supported Backdoor Settings
-
-The code covers the following backdoor settings where the corresponding model
-and data are available:
-
-| Setting | CLI name | SD1.4 detection | SD1.4 detox | SDXL detox |
-| --- | --- | :---: | :---: | :---: |
-| BadT2I-Tok | `pixel` | ✓ | ✓ | ✓ |
-| BadT2I-Sent | `pixel_mul_tokens` | ✓ | ✓ | ✓ |
-| EvilEdit | `eviledit` | ✓ | ✓ | — |
-| VillanBKD | `villian_mul` | ✓ | ✓ | — |
-| PersonalBKD-Dream | `personalBKD` | ✓ | ✓ | — |
-
-`villian_mul` is retained as the legacy CLI identifier for compatibility. The
-corresponding dataset directory uses the normalized spelling `villain_mul`.
-
 ## Environment
 
 The code has been smoke-tested in the `TCN` Conda environment with:
